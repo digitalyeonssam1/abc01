@@ -1,0 +1,14 @@
+:root {
+  font: 16px/1.5 system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: #f0f4ff;
+}
+
+#root {
+  min-height: 100vh;
+}
